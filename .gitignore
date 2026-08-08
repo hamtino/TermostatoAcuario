@@ -1,0 +1,16 @@
+# Arduino build artifacts
+build/
+*.o
+*.elf
+*.hex
+*.eep
+*.map
+
+# IDE/OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# gh / autenticacion
+*.token
